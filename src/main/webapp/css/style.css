@@ -1,0 +1,115 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.container {
+    width: 520px;
+    margin: 80px auto;
+    text-align: center;
+}
+
+h2 {
+    margin-bottom: 25px;
+}
+
+.menu {
+    margin-top: 25px;
+}
+
+.menu a {
+    display: inline-block;
+    margin: 0 20px;
+    color: blue;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.icon {
+    display: block;
+    font-size: 24px;
+}
+
+hr {
+    margin-top: 25px;
+    width: 360px;
+}
+
+.blue {
+    color: blue;
+}
+
+.red {
+    color: red;
+    font-weight: bold;
+}
+
+.radio-area {
+    display: inline-block;
+    text-align: left;
+    margin: 10px 0;
+}
+
+.radio-area label {
+    display: block;
+    margin: 6px 0;
+}
+
+input[type="submit"] {
+    padding: 4px 14px;
+    cursor: pointer;
+}
+
+.result-area {
+    width: 430px;
+    margin: 20px auto;
+    text-align: left;
+}
+
+.result-row {
+    display: flex;
+    align-items: center;
+    margin: 4px 0;
+}
+
+.fruit-name {
+    width: 95px;
+    padding: 3px;
+    color: black;
+    font-weight: bold;
+}
+
+/* 결과창 과일 이름 배경색 */
+.result-row:nth-child(1) .fruit-name {
+    background-color: yellow;
+}
+
+.result-row:nth-child(2) .fruit-name {
+    background-color: orange;
+}
+
+.result-row:nth-child(3) .fruit-name {
+    background-color: pink;
+}
+
+.result-row:nth-child(4) .fruit-name {
+    background-color: red;
+}
+
+.percent {
+    width: 55px;
+    padding-left: 5px;
+    font-weight: bold;
+}
+
+.bar-wrap {
+    width: 220px;
+    height: 22px;
+    background-color: #eeeeee;
+    border: 1px solid #cccccc;
+}
+
+.bar {
+    height: 100%;
+    background-color: blue;
+}
